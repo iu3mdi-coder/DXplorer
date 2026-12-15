@@ -1,0 +1,39 @@
+DXplorer — Licenza d'uso freeware / Freeware licence
+Copyright (c) 2026 Luca Milanetto, IU3MDI. Tutti i diritti riservati / All rights reserved.
+
+=============================== ITALIANO ===============================
+
+1. DXplorer è freeware: puoi scaricarlo, installarlo e usarlo gratuitamente, senza limiti di
+   tempo, per uso personale, in radioclub, contest, DXpedition e manifestazioni radioamatoriali.
+2. Puoi copiarlo e passarlo ad altri SOLO gratuitamente e nella sua forma originale e completa
+   (archivio o eseguibile non modificato, con questo file LICENSE.txt).
+3. NON è permesso: vendere DXplorer o includerlo in prodotti o servizi a pagamento; modificarlo,
+   decompilarlo o distribuirne versioni modificate; togliere o cambiare il nome dell'autore, i
+   marchi e queste condizioni; spacciarlo per opera propria. Per qualsiasi altro uso chiedere il
+   permesso scritto all'autore.
+4. DXplorer è fornito "COSÌ COM'È", senza alcuna garanzia. L'autore non risponde di danni a persone,
+   apparati, radio, computer o dati, né di trasmissioni involontarie. L'utente è responsabile del
+   rispetto delle norme radioamatoriali del proprio Paese (frequenze, potenza, identificazione).
+5. Le donazioni sono libere e facoltative: non danno diritto ad assistenza, aggiornamenti o
+   funzioni aggiuntive e non cambiano queste condizioni.
+6. I componenti di terze parti inclusi restano soggetti alle proprie licenze (vedi THIRD_PARTY.txt),
+   che prevalgono su questo documento per quei componenti.
+
+=============================== ENGLISH ================================
+
+1. DXplorer is freeware: you may download, install and use it free of charge, with no time limit,
+   for personal use, in radio clubs, contests, DXpeditions and amateur radio events.
+2. You may copy it and give it to others ONLY free of charge and in its original, complete form
+   (unmodified archive or executable, including this LICENSE.txt file).
+3. You may NOT: sell DXplorer or include it in paid products or services; modify, decompile it or
+   distribute modified versions; remove or change the author's name, trademarks or these terms;
+   claim it as your own work. Any other use requires the author's written permission.
+4. DXplorer is provided "AS IS", without warranty of any kind. The author is not liable for any
+   damage to people, equipment, radios, computers or data, nor for unintended transmissions. Users
+   are responsible for complying with their country's amateur radio regulations.
+5. Donations are voluntary: they do not entitle to support, updates or extra features and do not
+   change these terms.
+6. Bundled third-party components remain under their own licences (see THIRD_PARTY.txt), which
+   take precedence over this document for those components.
+
+Contatti / Contact: IU3MDI — iu3mdi@gmail.com

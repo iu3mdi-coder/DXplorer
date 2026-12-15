@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DXplorer · CW skimmer, DX cluster, RBN – IU3MDI</title>
+<meta name="description" content="DXplorer: CW skimmer per Windows con nominativi sopra il waterfall, frecce 599 nei pile-up in split, DX cluster, Reverse Beacon, RTTY, PSK. Freeware di IU3MDI.">
+<link rel="icon" href="img/favicon.png">
+<meta property="og:title" content="DXplorer · CW skimmer, DX cluster, RBN">
+<meta property="og:description" content="Freeware per Windows di IU3MDI: nominativi CW sopra il waterfall, frecce 599 nei pile-up, cluster, RBN, RTTY, PSK.">
+<meta property="og:image" content="img/logo.png">
+<style>
+:root{--bg:#0b1520;--card:#10202e;--line:#1d3446;--cyan:#22d3ee;--txt:#e6f1f8;--mut:#8fb1c6;--ok:#22c55e;--warm:#fbbf24}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+a{color:var(--cyan)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(11,21,32,.95);backdrop-filter:blur(6px);z-index:5}
+header .wrap{display:flex;align-items:center;gap:16px;height:60px}
+header img{height:34px}
+nav{margin-left:auto;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav a{color:var(--mut);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--txt)}
+.lang{border:1px solid var(--line);background:none;color:var(--txt);border-radius:8px;padding:4px 10px;cursor:pointer;font:inherit;font-size:14px}
+.hero{padding:56px 0 36px;text-align:center}
+.hero img.logo{max-width:520px;width:100%}
+.hero p.lead{font-size:20px;color:var(--mut);max-width:760px;margin:18px auto 28px}
+.btn{display:inline-block;background:var(--ok);color:#06210f;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:12px;font-size:18px;margin:6px}
+.btn.sec{background:none;color:var(--txt);border:1px solid var(--line);font-weight:600}
+.btn:hover{filter:brightness(1.1)}
+.small{font-size:14px;color:var(--mut)}
+.shot{border:1px solid var(--line);border-radius:12px;width:100%;display:block;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 20px}
+h3{margin:0 0 6px;font-size:18px;color:var(--cyan)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card p{margin:0;color:var(--mut)}
+.star{border-color:var(--warm)}
+.star h3{color:var(--warm)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.gallery figure{margin:0}
+.gallery img{width:100%;border-radius:10px;border:1px solid var(--line);cursor:zoom-in}
+figcaption{font-size:14px;color:var(--mut);margin-top:6px}
+ol li,ul li{margin:6px 0}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.notes{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px;max-height:420px;overflow:auto;white-space:pre-wrap;font-size:14px;color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mut);font-size:14px;text-align:center}
+#zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:10;cursor:zoom-out}
+#zoom img{max-width:96vw;max-height:94vh;border-radius:8px}
+body[data-lang="it"] .en, body[data-lang="en"] .it{display:none!important}
+@media (max-width:640px){nav a{display:none}.hero p.lead{font-size:17px}}
+</style>
+</head>
+<body data-lang="it">
+<header><div class="wrap">
+  <img src="img/icona.png" alt="DXplorer">
+  <strong>DXplorer</strong>
+  <nav>
+    <a href="#funzioni"><span class="it">Funzioni</span><span class="en">Features</span></a>
+    <a href="#immagini"><span class="it">Immagini</span><span class="en">Screenshots</span></a>
+    <a href="#download">Download</a>
+    <a href="#novita"><span class="it">Novità</span><span class="en">What's new</span></a>
+    <button class="lang" id="langbtn" type="button">English</button>
+  </nav>
+</div></header>
+
+<div class="wrap">
+<div class="hero">
+  <img class="logo" src="img/logo.png" alt="DXplorer – CW skimmer · cluster · RBN">
+  <p class="lead">
+    <span class="it">Il CW skimmer per Windows che mette i <b>nominativi sopra i segnali</b> nel waterfall e, nei pile-up in split, ti mostra con le <b>frecce 599</b> dove il DX sta ascoltando. Con DX cluster, Reverse Beacon, RTTY e PSK.</span>
+    <span class="en">The CW skimmer for Windows that puts <b>callsigns on top of the signals</b> in the waterfall and, in split pile-ups, shows with <b>599 arrows</b> where the DX is listening. With DX cluster, Reverse Beacon, RTTY and PSK.</span>
+  </p>
+  <a class="btn" href="https://github.com/iu3mdi-coder/DXplorer/releases/latest" id="dlbtn">⬇ <span class="it">Scarica DXplorer</span><span class="en">Download DXplorer</span> <span class="ver"></span></a>
+  <a class="btn sec" href="#novita"><span class="it">Novità</span><span class="en">What's new</span></a>
+  <p class="small"><span class="it">Gratuito (freeware) · Windows 10 / 11 · italiano e inglese</span><span class="en">Free (freeware) · Windows 10 / 11 · English and Italian</span></p>
+  <img class="shot" src="img/principale.jpg" alt="DXplorer">
+</div>
+</div>
+
+<section id="funzioni"><div class="wrap">
+  <h2><span class="it">Cosa fa</span><span class="en">What it does</span></h2>
+  <div class="grid">
+    <div class="card star"><h3>▼599 <span class="it">nei pile-up in split</span><span class="en">in split pile-ups</span></h3>
+      <p class="it">Legge i «TU 5NN» di chi ha appena collegato il DX e segna con una freccia dove il DX sta ascoltando, con una confidenza in percentuale.</p>
+      <p class="en">Reads the «TU 5NN» from stations that just worked the DX and marks with an arrow where the DX is listening, with a confidence percentage.</p></div>
+    <div class="card"><h3><span class="it">Skimmer CW</span><span class="en">CW skimmer</span></h3>
+      <p class="it">Decodifica tutti i segnali CW insieme e scrive il nominativo sopra ogni traccia. Decoder automatico: Goertzel sui segnali forti, rete neurale DeepCW su quelli deboli.</p>
+      <p class="en">Decodes all CW signals at once and writes the callsign above each trace. Automatic decoder: Goertzel on strong signals, DeepCW neural network on weak ones.</p></div>
+    <div class="card"><h3>DX cluster · Reverse Beacon</h3>
+      <p class="it">Cluster e RBN con filtri per banda, modo, continente e DXCC, bandiere, mappa con linea grigia. Clic sullo spot = la radio si sintonizza.</p>
+      <p class="en">Cluster and RBN with band, mode, continent and DXCC filters, flags, greyline map. Click a spot and the radio tunes to it.</p></div>
+    <div class="card"><h3><span class="it">Radio via TCI o CAT</span><span class="en">Radio via TCI or CAT</span></h3>
+      <p class="it">Funziona con CAT4OM, con gli SDR che hanno un server TCI e via CAT (es. Icom IC-7300). Frequenza, modo, split, PTT; modalità MASTER/SLAVE accanto a Log4OM.</p>
+      <p class="en">Works with CAT4OM, SDRs with a TCI server and via CAT (e.g. Icom IC-7300). Frequency, mode, split, PTT; MASTER/SLAVE mode alongside Log4OM.</p></div>
+    <div class="card"><h3>Keyer CW · RTTY · PSK</h3>
+      <p class="it">Keyer CW con memorie e CQ automatico, RTTY in FSK e AFSK, PSK31/63 con skimmer PSK. Log dei QSO verso Log4OM.</p>
+      <p class="en">CW keyer with memories and auto CQ, RTTY in FSK and AFSK, PSK31/63 with PSK skimmer. QSO logging to Log4OM.</p></div>
+    <div class="card"><h3><span class="it">Avvisi e DX</span><span class="en">Alerts and DX</span></h3>
+      <p class="it">Avvisi per DXCC e stati USA che ti mancano (dal log di Log4OM o ADIF), DXpedition in corso, calendario contest, radiofari NCDXF, scheda QRZ.com / HamQTH.</p>
+      <p class="en">Alerts for missing DXCC entities and US states (from your Log4OM or ADIF log), active DXpeditions, contest calendar, NCDXF beacons, QRZ.com / HamQTH lookup.</p></div>
+    <div class="card"><h3><span class="it">Spot verso il logger</span><span class="en">Spots to your logger</span></h3>
+      <p class="it">Server telnet locale (porta 7300): Log4OM, N1MM+ e gli altri logger ricevono gli spot del tuo skimmer come da un normale cluster.</p>
+      <p class="en">Local telnet server (port 7300): Log4OM, N1MM+ and other loggers receive your skimmer's spots like a normal cluster.</p></div>
+    <div class="card"><h3><span class="it">Sempre aggiornato</span><span class="en">Always up to date</span></h3>
+      <p class="it">Avvisa da solo quando esce una versione nuova e aggiorna ogni settimana il cty.dat dei prefissi DXCC. Guida completa inclusa.</p>
+      <p class="en">Tells you when a new version is out and updates the cty.dat DXCC prefix file every week. Full help included.</p></div>
+  </div>
+</div></section>
+
+<section id="immagini"><div class="wrap">
+  <h2><span class="it">Immagini</span><span class="en">Screenshots</span></h2>
+  <div class="gallery">
+    <figure><img src="img/split.jpg" alt=""><figcaption><span class="it">Spettro e waterfall in split, RX e TX</span><span class="en">Spectrum and waterfall in split, RX and TX</span></figcaption></figure>
+    <figure><img src="img/rbn.jpg" alt=""><figcaption><span class="it">Reverse Beacon con nominativi sulla banda</span><span class="en">Reverse Beacon with callsigns on the band</span></figcaption></figure>
+    <figure><img src="img/mappa.jpg" alt=""><figcaption><span class="it">Mappa con linea grigia</span><span class="en">Greyline map</span></figcaption></figure>
+    <figure><img src="img/dxpedition.jpg" alt=""><figcaption><span class="it">DXpedition annunciate e in corso</span><span class="en">Announced and active DXpeditions</span></figcaption></figure>
+    <figure><img src="img/avvisi.jpg" alt=""><figcaption><span class="it">Avvisi DXCC mancanti</span><span class="en">Missing DXCC alerts</span></figcaption></figure>
+    <figure><img src="img/contest.jpg" alt=""><figcaption><span class="it">Calendario contest</span><span class="en">Contest calendar</span></figcaption></figure>
+    <figure><img src="img/keyer.jpg" alt=""><figcaption><span class="it">Keyer CW</span><span class="en">CW keyer</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="download"><div class="wrap">
+  <h2>Download</h2>
+  <div class="dl">
+    <div class="card">
+      <h3><span class="it">Ultima versione</span><span class="en">Latest version</span> <span class="ver"></span></h3>
+      <p class="it">Tutti i file sono nella pagina delle versioni su GitHub. L'installer <b>DXplorer-Setup</b> (quando presente) è il modo più semplice: non serve altro. Lo <b>zip</b> si avvia con <code>avvia.bat</code> e richiede Python 3.11 o più recente.</p>
+      <p class="en">All files are on the GitHub releases page. The <b>DXplorer-Setup</b> installer (when available) is the easiest way: nothing else is needed. The <b>zip</b> starts with <code>avvia.bat</code> and needs Python 3.11 or newer.</p>
+      <div id="assets" style="margin-top:12px"></div>
+      <a class="btn" href="https://github.com/iu3mdi-coder/DXplorer/releases/latest">⬇ <span class="it">Vai al download</span><span class="en">Go to download</span></a>
+      <p class="small"><a href="https://github.com/iu3mdi-coder/DXplorer/releases"><span class="it">Versioni precedenti</span><span class="en">Older versions</span></a></p>
+    </div>
+    <div class="card">
+      <h3><span class="it">Per iniziare</span><span class="en">Getting started</span></h3>
+      <ol class="it">
+        <li>Scarica e installa (o scompatta lo zip e fai doppio clic su <code>avvia.bat</code>).</li>
+        <li>Al primo avvio si apre la finestra <b>Collegamento alla radio</b>: scegli TCI (es. CAT4OM su <code>ws://127.0.0.1:40002</code>) oppure CAT.</li>
+        <li>Imposta il tuo nominativo e il pitch CW della radio, poi <b>Connetti</b>.</li>
+        <li>La guida completa è nel programma: <b>ℹ Info · Guida</b>.</li>
+      </ol>
+      <ol class="en">
+        <li>Download and install (or unzip and double-click <code>avvia.bat</code>).</li>
+        <li>On first start the <b>Radio connection</b> window opens: choose TCI (e.g. CAT4OM on <code>ws://127.0.0.1:40002</code>) or CAT.</li>
+        <li>Set your callsign and your radio's CW pitch, then <b>Connect</b>.</li>
+        <li>The full help is inside the program: <b>ℹ Info · Help</b>.</li>
+      </ol>
+      <p class="small it">Windows potrebbe mostrare «Windows ha protetto il PC» perché il programma non è firmato: clic su «Ulteriori informazioni» › «Esegui comunque».</p>
+      <p class="small en">Windows may show «Windows protected your PC» because the program is not signed: click «More info» › «Run anyway».</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="novita"><div class="wrap">
+  <h2><span class="it">Novità dell'ultima versione</span><span class="en">What's new in the latest version</span></h2>
+  <div class="notes" id="notes"><p class="it">Le note di rilascio sono nella <a href="https://github.com/iu3mdi-coder/DXplorer/releases/latest">pagina della versione</a>.</p><p class="en">Release notes are on the <a href="https://github.com/iu3mdi-coder/DXplorer/releases/latest">release page</a>.</p></div>
+</div></section>
+
+<section id="licenza"><div class="wrap">
+  <h2><span class="it">Licenza e donazioni</span><span class="en">Licence and donations</span></h2>
+  <div class="grid">
+    <div class="card"><h3>Freeware</h3>
+      <p class="it">DXplorer è gratuito per uso personale, nei radioclub, nei contest e nelle DXpedition. Si può passare ad altri solo gratis e senza modifiche. Non si può vendere. Viene fornito così com'è, senza garanzia. Condizioni complete nel file <code>LICENSE.txt</code>.</p>
+      <p class="en">DXplorer is free for personal use, radio clubs, contests and DXpeditions. It may be passed on only free of charge and unmodified. It may not be sold. It is provided as is, without warranty. Full terms in <code>LICENSE.txt</code>.</p></div>
+    <div class="card"><h3>☕ <span class="it">Ti piace DXplorer?</span><span class="en">Enjoying DXplorer?</span></h3>
+      <p class="it">Una donazione libera aiuta a continuare lo sviluppo.</p>
+      <p class="en">A voluntary donation helps keep development going.</p>
+      <p style="margin-top:12px"><a class="btn" style="background:#ffc439;color:#14213d" href="https://www.paypal.me/LucaMilanetto" target="_blank" rel="noopener">PayPal · paypal.me/LucaMilanetto</a></p></div>
+  </div>
+</div></section>
+
+<footer>
+  DXplorer © 2026 Luca Milanetto, IU3MDI · Freeware · 73!<br>
+  <span class="it">Componenti di terze parti con le loro licenze: vedi THIRD_PARTY.txt.</span><span class="en">Third-party components under their own licences: see THIRD_PARTY.txt.</span>
+</footer>
+
+<div id="zoom"><img alt=""></div>
+
+<script>
+(function(){
+  var REPO = "iu3mdi-coder/DXplorer";
+  var body = document.body, btn = document.getElementById("langbtn");
+  function setLang(l){
+    body.dataset.lang = l; document.documentElement.lang = l;
+    btn.textContent = l === "it" ? "English" : "Italiano";
+    try { localStorage.setItem("dxp_lang", l); } catch(e) {}
+  }
+  var saved = null; try { saved = localStorage.getItem("dxp_lang"); } catch(e) {}
+  var q = new URLSearchParams(location.search).get("lang");
+  setLang(q || saved || ((navigator.language || "it").toLowerCase().indexOf("it") === 0 ? "it" : "en"));
+  btn.onclick = function(){ setLang(body.dataset.lang === "it" ? "en" : "it"); };
+
+  // ingrandimento immagini
+  var z = document.getElementById("zoom");
+  document.querySelectorAll(".gallery img, .shot").forEach(function(i){
+    i.style.cursor = "zoom-in";
+    i.onclick = function(){ z.firstElementChild.src = i.src; z.style.display = "flex"; };
+  });
+  z.onclick = function(){ z.style.display = "none"; };
+
+  function esc(t){ return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+  function inl(t){ return esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\*(.+?)\*/g,"<i>$1</i>").replace(/`(.+?)`/g,"<code>$1</code>"); }
+  function md(src){
+    var out = [], list = false;
+    src.replace(/\r/g,"").split("\n").forEach(function(l){
+      var m;
+      if (/^\s*[-*] /.test(l)) { if (!list) { out.push("<ul>"); list = true; } out.push("<li>" + inl(l.replace(/^\s*[-*] /,"")) + "</li>"); return; }
+      if (list) { out.push("</ul>"); list = false; }
+      if ((m = l.match(/^(#{1,4}) (.*)/))) out.push("<h3>" + inl(m[2]) + "</h3>");
+      else if (/^---+$/.test(l.trim())) out.push("<hr>");
+      else if (l.trim()) out.push("<p>" + inl(l) + "</p>");
+    });
+    if (list) out.push("</ul>");
+    return out.join("\n");
+  }
+  // ultima versione dalle Releases di GitHub
+  fetch("https://api.github.com/repos/" + REPO + "/releases/latest")
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(d){
+      if (!d) return;
+      var v = (d.tag_name || "").replace(/^v/i, "");
+      document.querySelectorAll(".ver").forEach(function(e){ e.textContent = v; });
+      var box = document.getElementById("assets"), first = null;
+      (d.assets || []).forEach(function(a){
+        var mb = (a.size / 1048576).toFixed(1);
+        var el = document.createElement("div");
+        el.innerHTML = '<a href="' + a.browser_download_url + '">⬇ ' + a.name + '</a> <span class="small">(' + mb + ' MB)</span>';
+        box.appendChild(el);
+        if (!first || /\.exe$/i.test(a.name)) first = first && /\.exe$/i.test(first.name) ? first : a;
+      });
+      if (first) document.getElementById("dlbtn").href = first.browser_download_url;
+      if (d.body) {
+        var n = document.getElementById("notes");
+        n.style.whiteSpace = "normal";
+        var parts = d.body.split(/\n-{3,}\s*\n/);
+        n.innerHTML = parts.length > 1 ? '<div class="it">' + md(parts[0]) + '</div><div class="en">' + md(parts.slice(1).join("\n")) + '</div>' : md(d.body);
+      }
+    })
+    .catch(function(){});
+})();
+</script>
+</body>
+</html>
