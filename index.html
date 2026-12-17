@@ -148,26 +148,32 @@ body[data-lang="it"] .en, body[data-lang="en"] .it{display:none!important}
   <div class="dl">
     <div class="card">
       <h3><span class="it">Ultima versione</span><span class="en">Latest version</span> <span class="ver"></span></h3>
-      <p class="it">Tutti i file sono nella pagina delle versioni su GitHub. L'installer <b>DXplorer-Setup</b> (quando presente) è il modo più semplice: non serve altro. Lo <b>zip</b> si avvia con <code>avvia.bat</code> e richiede Python 3.11 o più recente.</p>
-      <p class="en">All files are on the GitHub releases page. The <b>DXplorer-Setup</b> installer (when available) is the easiest way: nothing else is needed. The <b>zip</b> starts with <code>avvia.bat</code> and needs Python 3.11 or newer.</p>
+      <p class="it">Scarica <b>DXplorer-Setup</b>: fai doppio clic e si installa come un programma qualsiasi, con l'icona sul desktop e nel menu Start. <b>Non serve installare nient'altro</b> (niente Python).</p>
+      <p class="en">Download <b>DXplorer-Setup</b>: double-click it and it installs like any program, with desktop and Start menu icons. <b>Nothing else to install</b> (no Python).</p>
       <div id="assets" style="margin-top:12px"></div>
-      <a class="btn" href="https://github.com/iu3mdi-coder/DXplorer/releases/latest">⬇ <span class="it">Vai al download</span><span class="en">Go to download</span></a>
+      <a class="btn" id="dlbtn2" href="https://github.com/iu3mdi-coder/DXplorer/releases/latest">⬇ <span class="it">Scarica il Setup</span><span class="en">Download the Setup</span></a>
+      <p class="small it">Lo <b>zip</b> è per chi vuole avviarlo con Python (<code>avvia.bat</code>, Python 3.11 o più recente).</p>
+      <p class="small en">The <b>zip</b> is for those who want to run it with Python (<code>avvia.bat</code>, Python 3.11 or newer).</p>
       <p class="small"><a href="https://github.com/iu3mdi-coder/DXplorer/releases"><span class="it">Versioni precedenti</span><span class="en">Older versions</span></a></p>
     </div>
     <div class="card">
       <h3><span class="it">Per iniziare</span><span class="en">Getting started</span></h3>
       <ol class="it">
-        <li>Scarica e installa (o scompatta lo zip e fai doppio clic su <code>avvia.bat</code>).</li>
+        <li>Scarica <b>DXplorer-Setup</b>, fai doppio clic e segui l'installazione (Avanti, Avanti, Installa).</li>
+        <li>Avvia DXplorer dall'icona sul desktop o dal menu Start.</li>
         <li>Al primo avvio si apre la finestra <b>Collegamento alla radio</b>: scegli TCI (es. CAT4OM su <code>ws://127.0.0.1:40002</code>) oppure CAT.</li>
         <li>Imposta il tuo nominativo e il pitch CW della radio, poi <b>Connetti</b>.</li>
         <li>La guida completa è nel programma: <b>ℹ Info · Guida</b>.</li>
       </ol>
       <ol class="en">
-        <li>Download and install (or unzip and double-click <code>avvia.bat</code>).</li>
+        <li>Download <b>DXplorer-Setup</b>, double-click it and follow the installer (Next, Next, Install).</li>
+        <li>Start DXplorer from the desktop icon or the Start menu.</li>
         <li>On first start the <b>Radio connection</b> window opens: choose TCI (e.g. CAT4OM on <code>ws://127.0.0.1:40002</code>) or CAT.</li>
         <li>Set your callsign and your radio's CW pitch, then <b>Connect</b>.</li>
         <li>The full help is inside the program: <b>ℹ Info · Help</b>.</li>
       </ol>
+      <p class="small it">Per aggiornare basta installare la versione nuova sopra la vecchia: le impostazioni restano. DXplorer ti avvisa da solo quando ne esce una.</p>
+      <p class="small en">To update, just install the new version over the old one: settings are kept. DXplorer tells you when a new one is out.</p>
       <p class="small it">Windows potrebbe mostrare «Windows ha protetto il PC» perché il programma non è firmato: clic su «Ulteriori informazioni» › «Esegui comunque».</p>
       <p class="small en">Windows may show «Windows protected your PC» because the program is not signed: click «More info» › «Run anyway».</p>
     </div>
@@ -244,14 +250,14 @@ body[data-lang="it"] .en, body[data-lang="en"] .it{display:none!important}
       var v = (d.tag_name || "").replace(/^v/i, "");
       document.querySelectorAll(".ver").forEach(function(e){ e.textContent = v; });
       var box = document.getElementById("assets"), first = null;
-      (d.assets || []).forEach(function(a){
+      (d.assets || []).slice().sort(function(a, b){ return /\.exe$/i.test(b.name) - /\.exe$/i.test(a.name); }).forEach(function(a){
         var mb = (a.size / 1048576).toFixed(1);
         var el = document.createElement("div");
         el.innerHTML = '<a href="' + a.browser_download_url + '">⬇ ' + a.name + '</a> <span class="small">(' + mb + ' MB)</span>';
         box.appendChild(el);
         if (!first || /\.exe$/i.test(a.name)) first = first && /\.exe$/i.test(first.name) ? first : a;
       });
-      if (first) document.getElementById("dlbtn").href = first.browser_download_url;
+      if (first) { document.getElementById("dlbtn").href = first.browser_download_url; document.getElementById("dlbtn2").href = first.browser_download_url; }
       if (d.body) {
         var n = document.getElementById("notes");
         n.style.whiteSpace = "normal";
