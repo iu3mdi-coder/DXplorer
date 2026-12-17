@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://iu3mdi-coder.github.io/DXplorer/</loc>
     <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://iu3mdi-coder.github.io/DXplorer/?lang=it"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://iu3mdi-coder.github.io/DXplorer/?lang=en"/>
   </url>
 </urlset>
