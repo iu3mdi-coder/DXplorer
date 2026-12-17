@@ -3,12 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DXplorer · CW skimmer, DX cluster, RBN – IU3MDI</title>
-<meta name="description" content="DXplorer: CW skimmer per Windows con nominativi sopra il waterfall, frecce 599 nei pile-up in split, DX cluster, Reverse Beacon, FT8, RTTY, PSK e, in ricezione, RTTY meteo, NAVTEX e meteofax. Freeware di IU3MDI.">
+<title>DXplorer – CW skimmer, frecce 599, DX cluster, RBN, FT8, NAVTEX per Windows (freeware) – IU3MDI</title>
+<meta name="description" content="DXplorer: CW skimmer gratuito per Windows. Nominativi CW sopra il waterfall, frecce 599 nei pile-up in split, DX cluster, Reverse Beacon, FT8, RTTY, PSK, RTTY meteo, NAVTEX e meteofax. TCI (CAT4OM, ExpertSDR) e CAT (Icom IC-7300). Free CW skimmer for ham radio.">
+<meta name="keywords" content="CW skimmer, DXplorer, IU3MDI, radioamatore, ham radio, DX cluster, Reverse Beacon, RBN, pile-up, split, 599, TCI, CAT4OM, ExpertSDR, IC-7300, Log4OM, FT8, RTTY, PSK31, NAVTEX, meteofax, weather fax, CW decoder, freeware, Windows">
+<meta name="author" content="Luca Milanetto IU3MDI">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://iu3mdi-coder.github.io/DXplorer/">
+<link rel="alternate" hreflang="it" href="https://iu3mdi-coder.github.io/DXplorer/?lang=it">
+<link rel="alternate" hreflang="en" href="https://iu3mdi-coder.github.io/DXplorer/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://iu3mdi-coder.github.io/DXplorer/">
 <link rel="icon" href="img/favicon.png">
-<meta property="og:title" content="DXplorer · CW skimmer, DX cluster, RBN">
-<meta property="og:description" content="Freeware per Windows di IU3MDI: nominativi CW sopra il waterfall, frecce 599 nei pile-up, cluster, RBN, RTTY, PSK.">
-<meta property="og:image" content="img/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://iu3mdi-coder.github.io/DXplorer/">
+<meta property="og:site_name" content="DXplorer">
+<meta property="og:title" content="DXplorer – CW skimmer, DX cluster, RBN per Windows (freeware)">
+<meta property="og:description" content="Nominativi CW sopra il waterfall, frecce 599 nei pile-up in split, cluster, RBN, FT8, RTTY, PSK, NAVTEX, meteofax. Freeware di IU3MDI.">
+<meta property="og:image" content="https://iu3mdi-coder.github.io/DXplorer/img/principale.jpg">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://iu3mdi-coder.github.io/DXplorer/img/principale.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"DXplorer","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","url":"https://iu3mdi-coder.github.io/DXplorer/","downloadUrl":"https://github.com/iu3mdi-coder/DXplorer/releases/latest","image":"https://iu3mdi-coder.github.io/DXplorer/img/principale.jpg","description":"CW skimmer for ham radio: callsigns on the waterfall, 599 arrows in split pile-ups, DX cluster, Reverse Beacon, FT8, RTTY, PSK, NAVTEX, weather fax. TCI and CAT.","inLanguage":["it","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Luca Milanetto","alternateName":"IU3MDI"}}
+</script>
 <style>
 :root{--bg:#0b1520;--card:#10202e;--line:#1d3446;--cyan:#22d3ee;--txt:#e6f1f8;--mut:#8fb1c6;--ok:#22c55e;--warm:#fbbf24}
 *{box-sizing:border-box}
@@ -55,7 +72,7 @@ body[data-lang="it"] .en, body[data-lang="en"] .it{display:none!important}
 </head>
 <body data-lang="it">
 <header><div class="wrap">
-  <img src="img/icona.png" alt="DXplorer">
+  <img src="img/icona.png" alt="DXplorer icona">
   <strong>DXplorer</strong>
   <nav>
     <a href="#funzioni"><span class="it">Funzioni</span><span class="en">Features</span></a>
@@ -76,7 +93,7 @@ body[data-lang="it"] .en, body[data-lang="en"] .it{display:none!important}
   <a class="btn" href="https://github.com/iu3mdi-coder/DXplorer/releases/latest" id="dlbtn">⬇ <span class="it">Scarica DXplorer</span><span class="en">Download DXplorer</span> <span class="ver"></span></a>
   <a class="btn sec" href="#novita"><span class="it">Novità</span><span class="en">What's new</span></a>
   <p class="small"><span class="it">Gratuito (freeware) · Windows 10 / 11 · italiano e inglese</span><span class="en">Free (freeware) · Windows 10 / 11 · English and Italian</span></p>
-  <img class="shot" src="img/principale.jpg" alt="DXplorer">
+  <img class="shot" src="img/principale.jpg" alt="DXplorer CW skimmer: schermata principale">
 </div>
 </div>
 
@@ -116,13 +133,13 @@ body[data-lang="it"] .en, body[data-lang="en"] .it{display:none!important}
 <section id="immagini"><div class="wrap">
   <h2><span class="it">Immagini</span><span class="en">Screenshots</span></h2>
   <div class="gallery">
-    <figure><img src="img/split.jpg" alt=""><figcaption><span class="it">Spettro e waterfall in split, RX e TX</span><span class="en">Spectrum and waterfall in split, RX and TX</span></figcaption></figure>
-    <figure><img src="img/rbn.jpg" alt=""><figcaption><span class="it">Reverse Beacon con nominativi sulla banda</span><span class="en">Reverse Beacon with callsigns on the band</span></figcaption></figure>
-    <figure><img src="img/mappa.jpg" alt=""><figcaption><span class="it">Mappa con linea grigia</span><span class="en">Greyline map</span></figcaption></figure>
-    <figure><img src="img/dxpedition.jpg" alt=""><figcaption><span class="it">DXpedition annunciate e in corso</span><span class="en">Announced and active DXpeditions</span></figcaption></figure>
-    <figure><img src="img/avvisi.jpg" alt=""><figcaption><span class="it">Avvisi DXCC mancanti</span><span class="en">Missing DXCC alerts</span></figcaption></figure>
-    <figure><img src="img/contest.jpg" alt=""><figcaption><span class="it">Calendario contest</span><span class="en">Contest calendar</span></figcaption></figure>
-    <figure><img src="img/keyer.jpg" alt=""><figcaption><span class="it">Keyer CW</span><span class="en">CW keyer</span></figcaption></figure>
+    <figure><img src="img/split.jpg" alt="DXplorer: Spettro e waterfall in split, RX e TX" loading="lazy"><figcaption><span class="it">Spettro e waterfall in split, RX e TX</span><span class="en">Spectrum and waterfall in split, RX and TX</span></figcaption></figure>
+    <figure><img src="img/rbn.jpg" alt="DXplorer: Reverse Beacon con nominativi sulla banda" loading="lazy"><figcaption><span class="it">Reverse Beacon con nominativi sulla banda</span><span class="en">Reverse Beacon with callsigns on the band</span></figcaption></figure>
+    <figure><img src="img/mappa.jpg" alt="DXplorer: Mappa con linea grigia" loading="lazy"><figcaption><span class="it">Mappa con linea grigia</span><span class="en">Greyline map</span></figcaption></figure>
+    <figure><img src="img/dxpedition.jpg" alt="DXplorer: DXpedition annunciate e in corso" loading="lazy"><figcaption><span class="it">DXpedition annunciate e in corso</span><span class="en">Announced and active DXpeditions</span></figcaption></figure>
+    <figure><img src="img/avvisi.jpg" alt="DXplorer: Avvisi DXCC mancanti" loading="lazy"><figcaption><span class="it">Avvisi DXCC mancanti</span><span class="en">Missing DXCC alerts</span></figcaption></figure>
+    <figure><img src="img/contest.jpg" alt="DXplorer: Calendario contest" loading="lazy"><figcaption><span class="it">Calendario contest</span><span class="en">Contest calendar</span></figcaption></figure>
+    <figure><img src="img/keyer.jpg" alt="DXplorer: Keyer CW" loading="lazy"><figcaption><span class="it">Keyer CW</span><span class="en">CW keyer</span></figcaption></figure>
   </div>
 </div></section>
 
