@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DXplorer · CW skimmer, DX cluster, RBN – IU3MDI</title>
-<meta name="description" content="DXplorer: CW skimmer per Windows con nominativi sopra il waterfall, frecce 599 nei pile-up in split, DX cluster, Reverse Beacon, RTTY, PSK. Freeware di IU3MDI.">
+<meta name="description" content="DXplorer: CW skimmer per Windows con nominativi sopra il waterfall, frecce 599 nei pile-up in split, DX cluster, Reverse Beacon, FT8, RTTY, PSK e, in ricezione, RTTY meteo, NAVTEX e meteofax. Freeware di IU3MDI.">
 <link rel="icon" href="img/favicon.png">
 <meta property="og:title" content="DXplorer · CW skimmer, DX cluster, RBN">
 <meta property="og:description" content="Freeware per Windows di IU3MDI: nominativi CW sopra il waterfall, frecce 599 nei pile-up, cluster, RBN, RTTY, PSK.">
@@ -70,8 +70,8 @@ body[data-lang="it"] .en, body[data-lang="en"] .it{display:none!important}
 <div class="hero">
   <img class="logo" src="img/logo.png" alt="DXplorer – CW skimmer · cluster · RBN">
   <p class="lead">
-    <span class="it">Il CW skimmer per Windows che mette i <b>nominativi sopra i segnali</b> nel waterfall e, nei pile-up in split, ti mostra con le <b>frecce 599</b> dove il DX sta ascoltando. Con DX cluster, Reverse Beacon, RTTY e PSK.</span>
-    <span class="en">The CW skimmer for Windows that puts <b>callsigns on top of the signals</b> in the waterfall and, in split pile-ups, shows with <b>599 arrows</b> where the DX is listening. With DX cluster, Reverse Beacon, RTTY and PSK.</span>
+    <span class="it">Il CW skimmer per Windows che mette i <b>nominativi sopra i segnali</b> nel waterfall e, nei pile-up in split, ti mostra con le <b>frecce 599</b> dove il DX sta ascoltando. Con DX cluster, Reverse Beacon, FT8, RTTY e PSK, e un'anima <b>Utility</b> per ricevere RTTY meteo, NAVTEX e meteofax.</span>
+    <span class="en">The CW skimmer for Windows that puts <b>callsigns on top of the signals</b> in the waterfall and, in split pile-ups, shows with <b>599 arrows</b> where the DX is listening. With DX cluster, Reverse Beacon, FT8, RTTY and PSK, plus a <b>Utility</b> side to receive weather RTTY, NAVTEX and weather fax.</span>
   </p>
   <a class="btn" href="https://github.com/iu3mdi-coder/DXplorer/releases/latest" id="dlbtn">⬇ <span class="it">Scarica DXplorer</span><span class="en">Download DXplorer</span> <span class="ver"></span></a>
   <a class="btn sec" href="#novita"><span class="it">Novità</span><span class="en">What's new</span></a>
@@ -95,9 +95,12 @@ body[data-lang="it"] .en, body[data-lang="en"] .it{display:none!important}
     <div class="card"><h3><span class="it">Radio via TCI o CAT</span><span class="en">Radio via TCI or CAT</span></h3>
       <p class="it">Funziona con CAT4OM, con gli SDR che hanno un server TCI e via CAT (es. Icom IC-7300). Frequenza, modo, split, PTT; modalità MASTER/SLAVE accanto a Log4OM.</p>
       <p class="en">Works with CAT4OM, SDRs with a TCI server and via CAT (e.g. Icom IC-7300). Frequency, mode, split, PTT; MASTER/SLAVE mode alongside Log4OM.</p></div>
-    <div class="card"><h3>Keyer CW · RTTY · PSK</h3>
-      <p class="it">Keyer CW con memorie e CQ automatico, RTTY in FSK e AFSK, PSK31/63 con skimmer PSK. Log dei QSO verso Log4OM.</p>
-      <p class="en">CW keyer with memories and auto CQ, RTTY in FSK and AFSK, PSK31/63 with PSK skimmer. QSO logging to Log4OM.</p></div>
+    <div class="card star"><h3>🛰 Utility: RTTY meteo · NAVTEX · Meteofax</h3>
+      <p class="it">Con il pulsante <b>🛰 UTILITY</b> DXplorer diventa un ricevitore di servizi: bollettini RTTY meteo (DWD) con SYNOP/SHIP tradotti in parole, NAVTEX 518/490 kHz con tabella dei messaggi, carte meteofax raddrizzate e salvate in PNG, elenco stazioni e formati.</p>
+      <p class="en">With the <b>🛰 UTILITY</b> button DXplorer becomes a utility receiver: weather RTTY bulletins (DWD) with SYNOP/SHIP decoded into words, NAVTEX 518/490 kHz with a message table, weather fax charts deskewed and saved as PNG, station list and formats.</p></div>
+    <div class="card"><h3>FT8 · Keyer CW · RTTY · PSK</h3>
+      <p class="it">FT8 nella barra radioamatore. Keyer CW con memorie e CQ automatico, RTTY in FSK e AFSK, PSK31/63 con skimmer PSK. Log dei QSO verso Log4OM.</p>
+      <p class="en">FT8 in the ham radio bar. CW keyer with memories and auto CQ, RTTY in FSK and AFSK, PSK31/63 with PSK skimmer. QSO logging to Log4OM.</p></div>
     <div class="card"><h3><span class="it">Avvisi e DX</span><span class="en">Alerts and DX</span></h3>
       <p class="it">Avvisi per DXCC e stati USA che ti mancano (dal log di Log4OM o ADIF), DXpedition in corso, calendario contest, radiofari NCDXF, scheda QRZ.com / HamQTH.</p>
       <p class="en">Alerts for missing DXCC entities and US states (from your Log4OM or ADIF log), active DXpeditions, contest calendar, NCDXF beacons, QRZ.com / HamQTH lookup.</p></div>
